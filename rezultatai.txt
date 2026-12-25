@@ -1,0 +1,568 @@
+=== ZODZIAI,KURIE PASIKARTOJA DAUGIAU NEI 1 KARTA ===
+Žodis | Kiekis
+----------------
+000 | 4
+10 | 2
+100 | 3
+14 | 2
+2018 | 2
+38 | 2
+39 | 2
+abiejų | 2
+afroazinių | 4
+afroazinė | 2
+akies | 3
+akis | 4
+akys | 2
+american | 2
+amerikos | 2
+angl | 18
+ant | 5
+apie | 6
+apytikrė | 2
+ar | 4
+arba | 19
+association | 2
+aukštai | 4
+aukščio | 2
+be | 6
+bei | 3
+bengalijos | 2
+bet | 6
+beveik | 4
+buvo | 5
+būti | 4
+cat | 11
+catus | 6
+chaus | 3
+cm | 4
+coon | 2
+council | 2
+dalis | 2
+dantys | 2
+daug | 4
+daugiau | 8
+dauguma | 2
+dažnai | 4
+dažniausiai | 2
+didelio | 2
+dieną | 2
+draugija | 2
+duomenimis | 2
+dvigubai | 2
+dėl | 4
+dūžių | 2
+egipte | 2
+eilės | 2
+esant | 2
+esantis | 2
+fancy | 2
+felis | 16
+formą | 2
+funkciją | 2
+gali | 21
+galima | 3
+galiuko | 2
+galūnių | 2
+garsas | 3
+garso | 3
+garsą | 2
+gerai | 4
+geresnė | 2
+girdėti | 2
+glostymas | 3
+governing | 2
+gynyba | 2
+gyvūnai | 2
+gyvūnų | 2
+hibridas | 4
+hibridinė | 2
+hz | 3
+iki | 9
+informacijos | 3
+ir | 53
+iš | 15
+išgyvena | 3
+išskyrus | 2
+išvesta | 2
+jei | 2
+ji | 2
+jie | 2
+jis | 2
+jo | 2
+jos | 5
+juos | 2
+jų | 3
+kad | 14
+kai | 8
+kailio | 2
+kaip | 7
+kartais | 2
+kartus | 2
+kartų | 2
+kate | 2
+katei | 3
+katinių | 2
+katė | 42
+katėms | 3
+katės | 65
+katę | 9
+kaulų | 2
+kačiukai | 3
+kačių | 44
+kg | 4
+kilo | 3
+kilusios | 4
+kipre | 2
+kitaip | 3
+kito | 2
+kitų | 6
+klausa | 2
+klausos | 2
+kuriame | 2
+kurie | 2
+kurios | 3
+kurių | 3
+kūno | 5
+kūną | 2
+laikomos | 2
+lauką | 2
+leidžia | 2
+leptailurus | 3
+letenų | 3
+lietuvoje | 2
+lybica | 8
+maine | 2
+maisto | 2
+manoma | 6
+matyti | 2
+maždaug | 3
+medžioti | 2
+meinkūnas | 2
+metu | 2
+metų | 4
+miaukimas | 3
+miaukimu | 2
+miega | 4
+murkimu | 2
+mėgėjų | 3
+nagai | 2
+nagus | 2
+namine | 2
+naminių | 12
+naminės | 9
+naminę | 2
+natūrali | 2
+nauda | 2
+ne | 7
+nedidelių | 2
+negali | 2
+nei | 14
+nemažai | 2
+nervinių | 2
+nors | 3
+nuo | 15
+nustatyti | 2
+nėra | 3
+objekto | 2
+of | 2
+organas | 3
+oro | 2
+pagerina | 2
+panašus | 2
+paprastai | 7
+pasaulyje | 2
+pat | 4
+pačios | 2
+peles | 2
+per | 6
+pieniniai | 2
+plg | 2
+plėšrūnas | 2
+pojūtis | 2
+poreikius | 2
+porūšio | 3
+porūšių | 2
+pr | 3
+pradedant | 2
+prie | 3
+prieš | 2
+priklauso | 3
+pripažįsta | 4
+pusiausvyros | 3
+pvz | 7
+regą | 2
+regėjimo | 3
+regėjimą | 2
+reiškia | 2
+rex | 2
+ritmas | 2
+rūšies | 6
+rūšių | 2
+savanos | 4
+savo | 5
+senovės | 3
+serval | 3
+servalų | 2
+singapūro | 3
+skausmą | 2
+skiria | 2
+skirtingai | 2
+skonį | 2
+smulkiausios | 2
+smulkių | 3
+snukio | 2
+stambiausios | 2
+stambiausių | 2
+su | 7
+sudaro | 2
+sukelia | 3
+sukryžminus | 6
+sąrašas | 2
+sėkmingai | 2
+tai | 8
+taip | 5
+tarp | 8
+tarptautinė | 2
+taryba | 2
+tačiau | 9
+teigia | 2
+the | 6
+tiek | 2
+tik | 7
+to | 2
+tradicinė | 2
+trečiąjį | 2
+tuo | 2
+turi | 3
+tvarka | 2
+uodegos | 3
+uosle | 2
+uoslė | 3
+už | 4
+valdančioji | 2
+van | 2
+veisles | 3
+veislių | 6
+veislė | 6
+veislės | 12
+veislę | 2
+vienas | 3
+vieną | 2
+vietą | 2
+virš | 2
+visos | 3
+visų | 2
+voką | 2
+vėliau | 2
+ypač | 2
+yra | 34
+× | 2
+į | 7
+įskaitant | 2
+įvairiai | 2
+šaltiniai | 2
+šiam | 2
+šio | 2
+šios | 3
+širdies | 2
+šis | 3
+šunų | 3
+šviesoje | 3
+šviesą | 2
+ūsai | 5
+ūsus | 3
+žinoma | 2
+žmogaus | 8
+žmonių | 3
+žmonės | 2
+– | 18
+„miau“ | 2
+
+=== CROSS-REFERENCE LENTELE (eiluciu numeriai) ===
+Žodis | Kiekis | Eilutės
+-----------------------------------
+000 | 4 | 65
+10 | 2 | 65, 120
+100 | 3 | 65, 88, 95
+14 | 2 | 20, 70
+2018 | 2 | 20, 103
+38 | 2 | 20, 48
+39 | 2 | 48, 103
+abiejų | 2 | 67, 73
+afroazinių | 4 | 9, 134, 135
+afroazinė | 2 | 134, 135
+akies | 3 | 54, 58
+akis | 4 | 54, 56, 58
+akys | 2 | 60, 62
+american | 2 | 114, 131
+amerikos | 2 | 114, 131
+angl | 18 | 25, 110, 111, 112, 113, 114, 115, 116, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131
+ant | 5 | 39, 41, 73, 84
+apie | 6 | 9, 28, 60, 65, 75
+apytikrė | 2 | 108, 120
+ar | 4 | 88, 98, 135
+arba | 19 | 1, 39, 41, 51, 58, 62, 73, 79, 81, 88, 93, 95, 101, 120
+association | 2 | 103
+aukštai | 4 | 41
+aukščio | 2 | 39, 41
+be | 6 | 3, 39, 73, 101
+bei | 3 | 39, 43, 84
+bengalijos | 2 | 137
+bet | 6 | 17, 54, 60, 75, 122, 124
+beveik | 4 | 33, 101, 134, 135
+buvo | 5 | 9, 25, 136, 137, 138
+būti | 4 | 41, 67, 98
+cat | 11 | 103, 110, 111, 115, 116, 122, 127, 128
+catus | 6 | 1, 103, 122, 124
+chaus | 3 | 124, 136
+cm | 4 | 25, 39, 67
+coon | 2 | 25, 123
+council | 2 | 103, 122
+dalis | 2 | 28, 77
+dantys | 2 | 28
+daug | 4 | 46, 54, 75
+daugiau | 8 | 3, 9, 20, 46, 54, 70, 88, 103
+dauguma | 2 | 41, 46
+dažnai | 4 | 39, 90, 95, 98
+dažniausiai | 2 | 62, 98
+didelio | 2 | 39, 56
+dieną | 2 | 46, 54
+draugija | 2 | 103
+duomenimis | 2 | 20, 103
+dvigubai | 2 | 70, 75
+dėl | 4 | 25, 46, 77, 84
+dūžių | 2 | 48
+egipte | 2 | 9, 14
+eilės | 2 | 108, 120
+esant | 2 | 54, 98
+esantis | 2 | 39, 70
+fancy | 2 | 103, 122
+felis | 16 | 1, 9, 103, 122, 124, 134, 135, 136
+formą | 2 | 56, 75
+funkciją | 2 | 17, 73
+gali | 21 | 3, 17, 25, 35, 41, 56, 65, 67, 73, 75, 88, 95, 98
+galima | 3 | 41, 51, 58
+galiuko | 2 | 25
+galūnių | 2 | 65, 75
+garsas | 3 | 93, 95
+garso | 3 | 67
+garsą | 2 | 65, 98
+gerai | 4 | 39, 51, 75, 84
+geresnė | 2 | 51, 70
+girdėti | 2 | 65
+glostymas | 3 | 81
+governing | 2 | 103, 122
+gynyba | 2 | 35, 90
+gyvūnai | 2 | 17, 46
+gyvūnų | 2 | 3, 46
+hibridas | 4 | 122, 124, 136
+hibridinė | 2 | 137, 138
+hz | 3 | 65
+iki | 9 | 20, 25, 28, 60, 65, 95
+informacijos | 3 | 20, 75, 103
+ir | 53 | 1, 3, 5, 6, 9, 14, 17, 20, 25, 35, 39, 41, 43, 46, 48, 51, 60, 65, 73, 75, 79, 81, 88, 93, 95, 124, 137, 139, 142
+iš | 15 | 9, 17, 39, 41, 58, 73, 77, 124, 134, 135, 139
+išgyvena | 3 | 3, 20
+išskyrus | 2 | 1, 35
+išvesta | 2 | 137, 138
+jei | 2 | 20, 39
+ji | 2 | 58, 75
+jie | 2 | 75
+jis | 2 | 56, 58
+jo | 2 | 75
+jos | 5 | 39, 46, 54, 65, 95
+juos | 2 | 35, 98
+jų | 3 | 14, 73, 75
+kad | 14 | 9, 17, 39, 43, 56, 60, 84, 95, 98
+kai | 8 | 25, 43, 58, 93, 98, 101
+kailio | 2 | 73, 101
+kaip | 7 | 17, 35, 60, 93, 95, 122
+kartais | 2 | 3, 98
+kartus | 2 | 54
+kartų | 2 | 70, 84
+kate | 2 | 136, 138
+katei | 3 | 70, 75, 81
+katinių | 2 | 1, 35
+katė | 42 | 1, 3, 9, 20, 25, 28, 33, 35, 39, 41, 46, 54, 58, 67, 75, 84, 95, 98, 107, 110, 114, 115, 116, 122, 127, 128, 129, 130, 131, 134, 135, 136, 137, 138
+katėms | 3 | 20, 81
+katės | 65 | 3, 5, 6, 9, 14, 17, 20, 24, 25, 28, 32, 33, 35, 39, 43, 46, 48, 51, 54, 56, 58, 60, 65, 67, 70, 77, 79, 81, 84, 88, 90, 98, 122, 124, 134, 137, 139
+katę | 9 | 20, 51, 136, 137, 138, 139
+kaulų | 2 | 28, 39
+kačiukai | 3 | 65, 95, 139
+kačių | 44 | 1, 3, 9, 17, 20, 25, 35, 39, 41, 43, 51, 62, 65, 67, 73, 90, 93, 98, 101, 103, 107, 108, 119, 120, 122, 124, 133, 134, 135, 137, 139, 142
+kg | 4 | 25
+kilo | 3 | 124, 135, 137
+kilusios | 4 | 9, 122, 134, 135
+kipre | 2 | 9
+kitaip | 3 | 70, 93
+kito | 2 | 9, 67
+kitų | 6 | 9, 33, 46, 60, 98, 135
+klausa | 2 | 64, 67
+klausos | 2 | 65
+kuriame | 2 | 9, 54
+kurie | 2 | 17, 73
+kurios | 3 | 101, 137
+kurių | 3 | 25, 95
+kūno | 5 | 39, 48, 88
+kūną | 2 | 39
+laikomos | 2 | 17, 90
+lauką | 2 | 20, 60
+leidžia | 2 | 35, 70
+leptailurus | 3 | 122, 139
+letenų | 3 | 39, 73
+lietuvoje | 2 | 11, 142
+lybica | 8 | 9, 134, 135
+maine | 2 | 25, 123
+maisto | 2 | 17, 90
+manoma | 6 | 17, 39, 60, 84, 98
+matyti | 2 | 54, 58
+maždaug | 3 | 9, 70
+medžioti | 2 | 3, 41
+meinkūnas | 2 | 119, 123
+metu | 2 | 33, 39
+metų | 4 | 9, 11, 20
+miaukimas | 3 | 92, 93, 95
+miaukimu | 2 | 88
+miega | 4 | 46, 58
+murkimu | 2 | 88
+mėgėjų | 3 | 103, 122
+nagai | 2 | 35
+nagus | 2 | 35
+namine | 2 | 136, 138
+naminių | 12 | 25, 103, 107, 108, 119, 120, 122, 124, 133, 135, 139
+naminės | 9 | 3, 6, 9, 14, 20, 88, 122, 124, 134
+naminę | 2 | 137, 139
+natūrali | 2 | 107, 119
+nauda | 2 | 16, 17
+ne | 7 | 17, 33, 39, 43, 56, 75, 142
+nedidelių | 2 | 3, 135
+negali | 2 | 54, 84
+nei | 14 | 3, 25, 28, 37, 39, 46, 51, 54, 65, 70, 88
+nemažai | 2 | 20, 43
+nervinių | 2 | 65, 75
+nors | 3 | 20, 90
+nuo | 15 | 11, 17, 20, 25, 33, 35, 48, 56, 58, 65, 67, 95, 108, 120
+nustatyti | 2 | 67, 75
+nėra | 3 | 54, 122, 124
+objekto | 2 | 60, 75
+of | 2 | 103, 122
+organas | 3 | 70, 75
+oro | 2 | 75
+pagerina | 2 | 54, 60
+panašus | 2 | 77, 95
+paprastai | 7 | 20, 25, 28, 90
+pasaulyje | 2 | 1, 142
+pat | 4 | 20, 25, 67
+pačios | 2 | 33, 88
+peles | 2 | 17
+per | 6 | 20, 46, 48, 56, 77, 81
+pieniniai | 2 | 28
+plg | 2 | 60, 65
+plėšrūnas | 2 | 3, 54
+pojūtis | 2 | 39
+poreikius | 2 | 88, 90
+porūšio | 3 | 9, 134, 135
+porūšių | 2 | 124, 139
+pr | 3 | 9
+pradedant | 2 | 108, 120
+prie | 3 | 75, 79
+prieš | 2 | 33, 81
+priklauso | 3 | 25, 48, 95
+pripažįsta | 4 | 103
+pusiausvyros | 3 | 39
+pvz | 7 | 25, 39, 51, 67, 93, 95, 98
+regą | 2 | 51, 54
+regėjimo | 3 | 54, 60
+regėjimą | 2 | 77
+reiškia | 2 | 79, 88
+rex | 2 | 112, 113
+ritmas | 2 | 48
+rūšies | 6 | 9, 122, 124, 135, 136, 138
+rūšių | 2 | 3, 135
+savanos | 4 | 122, 139
+savo | 5 | 39, 41, 43, 88, 98
+senovės | 3 | 9, 14
+serval | 3 | 122, 139
+servalų | 2 | 122, 139
+singapūro | 3 | 25, 107, 110
+skausmą | 2 | 81, 95
+skiria | 2 | 60, 84
+skirtingai | 2 | 17, 33
+skonį | 2 | 51, 84
+smulkiausios | 2 | 105, 108
+smulkių | 3 | 3, 17, 135
+snukio | 2 | 79, 88
+stambiausios | 2 | 118, 139
+stambiausių | 2 | 120
+su | 7 | 37, 51, 54, 122, 136, 138
+sudaro | 2 | 3, 28
+sukelia | 3 | 81, 98
+sukryžminus | 6 | 122, 136, 137, 138, 139
+sąrašas | 2 | 108, 120
+sėkmingai | 2 | 3, 39
+tai | 8 | 33, 35, 54, 60, 75, 98, 122, 124
+taip | 5 | 20, 25, 39, 67
+tarp | 8 | 25, 48, 98, 139
+tarptautinė | 2 | 103
+taryba | 2 | 103, 122
+tačiau | 9 | 20, 25, 51, 54, 70, 81, 90, 93
+teigia | 2 | 9
+the | 6 | 103, 122
+tiek | 2 | 75
+tik | 7 | 11, 17, 33, 35, 75, 95, 135
+to | 2 | 46, 77
+tradicinė | 2 | 122, 124
+trečiąjį | 2 | 58
+tuo | 2 | 20, 43
+turi | 3 | 28, 51, 58
+tvarka | 2 | 108, 120
+uodegos | 3 | 25, 88, 101
+uosle | 2 | 51, 84
+uoslė | 3 | 51, 69, 70
+už | 4 | 39, 54, 75, 77
+valdančioji | 2 | 103, 122
+van | 2 | 130
+veisles | 3 | 103, 122
+veislių | 6 | 25, 101, 103, 108, 120
+veislė | 6 | 25, 107, 119, 122, 124, 137
+veislės | 12 | 25, 73, 100, 101, 105, 118, 122, 124, 135, 137
+veislę | 2 | 103
+vienas | 3 | 9, 67, 142
+vieną | 2 | 122, 139
+vietą | 2 | 33, 67
+virš | 2 | 73
+visos | 3 | 43, 134, 135
+visų | 2 | 35, 139
+voką | 2 | 58
+vėliau | 2 | 39, 95
+ypač | 2 | 46, 137
+yra | 34 | 3, 20, 25, 35, 37, 39, 46, 48, 51, 54, 58, 60, 65, 67, 70, 75, 81, 90, 98, 101, 134, 139, 142
+× | 2 | 122, 124
+į | 7 | 20, 28, 33, 54, 77, 95
+įskaitant | 2 | 120, 122
+įvairiai | 2 | 41, 103
+šaltiniai | 2 | 9
+šiam | 2 | 9, 39
+šio | 2 | 17, 134
+šios | 3 | 20, 136, 138
+širdies | 2 | 48
+šis | 3 | 41, 93, 124
+šunų | 3 | 17, 25, 70
+šviesoje | 3 | 54, 75
+šviesą | 2 | 54
+ūsai | 5 | 73, 75, 79
+ūsus | 3 | 73, 75, 77
+žinoma | 2 | 20, 39
+žmogaus | 8 | 6, 51, 54, 60, 65, 70, 95
+žmonių | 3 | 1, 3, 17
+žmonės | 2 | 5, 9
+– | 18 | 1, 14, 20, 25, 37, 54, 56, 60, 65, 70, 75, 79, 93, 98
+„miau“ | 2 | 93
+
+=== RASTI URL ===
+https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-are-cats-domesticated-180955111/
+https://www.guinnessworldrecords.com/world-records/oldest-cat-ever
+tica.org
+https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/
+www.wikipedia.lt
