@@ -49,7 +49,7 @@ string Skiryba(const string& z) {
 
 int main() {
     string FailoPavadinimas = "tekstas.txt";
-    ifstream in(failoPavadinimas);
+    ifstream in(FailoPavadinimas);
 
     if (!in) {
         cerr << "Nepavyko atidaryti failo " << FailoPavadinimas << "\n";
@@ -86,7 +86,7 @@ int main() {
         string zodis;
         while (iss >> zodis) {
             zodis = Skiryba(zodis);
-            if (zodis.empty()) continue;
+            if (zodis.empty() || zodis.size() <= 1) continue;
             zodis = Mazosios(zodis);
 
             ZodziuKiekiai[zodis]++;
@@ -98,7 +98,7 @@ int main() {
     }
 
     ofstream out("rezultatai.txt");
-    out << "=== ZODZIAI, PASIKARTOJE DAUGIAU NEI 1 KARTA ===\n";
+    out << "=== ZODZIAI,KURIE PASIKARTOJA DAUGIAU NEI 1 KARTA ===\n";
     out << "Žodis | Kiekis\n";
     out << "----------------\n";
     for (const auto& p : ZodziuKiekiai) {
@@ -133,6 +133,6 @@ int main() {
         cout << " - " << u << "\n";
     }
 
-    cout << "\nRezultatai įrašyti į rezultatai.txt\n";
+    cout << "\nRezultatai irasyti i rezultatai.txt\n";
     return 0;
 }
