@@ -10,7 +10,7 @@
 
 using namespace std;
 
-string Mazosios(onst string& s) {
+string Mazosios(const string& s) {
     string rez = s;
     for (size_t i = 0; i < rez.size(); ++i) {
         unsigned char c = static_cast<unsigned char>(rez[i]);
